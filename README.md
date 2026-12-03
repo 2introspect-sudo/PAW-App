@@ -1,4 +1,4 @@
-# People Are Wild — Companion App (Prototype)
+# People Are Wild — Companion App
 
 An interactive companion to *People Are Wild: A Field Guide to Understanding Human Behavior* by Stacy McCoy, LCPC (Root & Crown Books).
 
